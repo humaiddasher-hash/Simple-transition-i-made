@@ -1,0 +1,16 @@
+body{
+  background: black;
+}
+div{
+  width: 100px;
+  height: 100px;
+  background: red;
+}
+div:hover{
+  width: 250px;
+  height: 1000px;
+  background: blue;
+}
+div{
+  transition-duration: 2s;
+}
